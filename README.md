@@ -1,4 +1,4 @@
-# TemservPatcher
+# TermServPatcher
 
 A single-file PowerShell patcher for `termsrv.dll` that enables **concurrent RDP
 sessions** on Windows — connect to a workstation or server over RDP without
@@ -42,7 +42,7 @@ Run it **as Administrator** on the target machine (it will self-elevate if you
 don't):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\TemservPatcher.ps1
+powershell -ExecutionPolicy Bypass -File .\TermServPatcher.ps1
 ```
 
 It runs locally, with no arguments. To apply it remotely, push and run it with
@@ -51,7 +51,7 @@ whatever tool you already use — for example:
 - **SCCM / ConfigMgr "Run Script"** — near real-time, and works even when the
   machine is off-LAN.
 - **An RMM agent** (e.g. MeshCentral) — can both deliver and run the script.
-- **PsExec** — `psexec \\HOST -s -c TemservPatcher.ps1`.
+- **PsExec** — `psexec \\HOST -s -c TermServPatcher.ps1`.
 
 Then RDP in as you normally would, with your own client — the script does not
 open an RDP session itself.
@@ -71,4 +71,4 @@ open an RDP session itself.
 
 | File | Purpose |
 |------|---------|
-| `TemservPatcher.ps1` | The patcher. |
+| `TermServPatcher.ps1` | The patcher. |
